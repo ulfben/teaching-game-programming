@@ -22,7 +22,7 @@ A course about becoming a better developer in any language, taught in C++ to stu
 | [Error handling workshop](https://github.com/ulfben/error-handling-workshop) | Designing an error-handling policy for a game configuration loader, from classifying failures to deciding how the caller responds. |
 | [RAII and container workshop](https://github.com/ulfben/ModernCPP-RAII-Container-Workshop) | How ownership, move semantics and exception safety shape a type. The reference implementation shows how a resource manager grows into a small container usable with standard algorithms. |
 | [Snake refactoring workshop](https://github.com/ulfben/snake-refactoring-workshop) | Reviewing and improving an existing game while preserving its behaviour. The workshop uses a Snake clone originally written by a first-year student. |
-| [Rabin profiler workshop](https://github.com/ulfben/Rabin2025) | Evaluating an existing C API, identifying its design trade-offs and deciding what should change when modernising it in C++. Based on Steve Rabin’s profiler from *Game Programming Gems (2000)*. |
+| [Rabin profiler workshop](https://github.com/ulfben/rabin-profiler-workshop) | Evaluating an existing C API, identifying its design trade-offs and deciding what should change when modernising it in C++. Based on Steve Rabin’s profiler from *Game Programming Gems (2000)*. |
 
 ## [Scalable Game Worlds in C++](https://www.uu.se/en/study/course?query=5SD820)
 
