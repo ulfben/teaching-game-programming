@@ -85,8 +85,17 @@ A course about becoming a better developer in any language, taught in C++ to stu
 
 ### Introduction to Game Development for Android
 
-I taught game development in Kotlin on the Android platform, covering game loops, input, rendering and game architecture. The course is no longer offered. I plan to bring selected teaching materials from its former course website into this index.
+From 2017 to 2025 I taught game development in Kotlin on the Android platform, an elective that is no longer offered. Students learned the platform and game programming at the same time: each week they coded along with my process videos as I built the next step of a shared game, then extended that game into their own for an assessed assignment. The [course repository](https://github.com/ulfben/intro-to-android-game-development) keeps each game's step-by-step history, the articles that explained each step, and the assignment briefs.
 
+![An Asteroids clone in wireframe: the ship shoots, and asteroids turn red while they collide](assets/android-asteroids-collision.gif)
+
+*From the OpenGL module: a simple Asteroids clone with vertex-accurate collision detection.*
+
+| Project | What I used it to teach |
+| --- | --- |
+| [Space Shooter](https://github.com/ulfben/intro-to-android-game-development/tree/main/spaceshooter) | A game loop, entities and collision, and an orientation to the whole Android platform: activities and their lifecycle, resources, intents, touch input, sound and saved data, and a `SurfaceView` with its own game thread. |
+| [Platformer](https://github.com/ulfben/intro-to-android-game-development/tree/main/platformer) | World units, a tile-based level, a camera with culling and AABB collision response, while working within a device's limits: memory-aware bitmap loading, immersive fullscreen, and input from touch, controllers and the accelerometer. |
+| [Asteroids](https://github.com/ulfben/intro-to-android-game-development/tree/main/asteroids) | Hardware-accelerated rendering with OpenGL ES 2.0: shaders, projection and camera matrices, generated vector meshes and polygon collision. This module was taught until 2021. |
 
 [5SD816]: https://www.uu.se/en/study/syllabus?query=a8f8f867-0d66-11f1-bf4f-d64a1a1d4914
 [5SD817]: https://www.uu.se/en/study/syllabus?query=51135
