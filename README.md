@@ -10,7 +10,7 @@ Programming courses are in **bold**, with course codes linked to syllabi.
 
 | Year | Period | Course code | Course | Taught by |
 | ---: | ---: | :--- | :--- | :--- |
-| 1 | 1 | [5SD816] | **[Introduction to C++ for Game Developers](#introduction-to-c-for-game-developers)** | [Ulf], [Soraya], [Felix], [Dace] |
+| 1 | 1 | [5SD816] | **[Introduction to C++ for Game Developers](#introduction-to-c-for-game-developers)** | [Soraya], [Felix], [Dace] |
 | 1 | 2 | [5SD817] | **2D Game Programming with C++** | [Felix], [Dace] |
 | 1 | 3 | [5SD901] | **Linear Algebra, Trigonometry and Geometry** | [Eliel] |
 | 1 | 4 | [5SD071] | Arcade Games ([showcase ↗][arcade-showcase]) | (most of the department) |
