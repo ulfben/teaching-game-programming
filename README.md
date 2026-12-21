@@ -13,15 +13,15 @@ Programming courses are in **bold**, with course codes linked to syllabi.
 | 1 | 1 | [5SD816] | **[Introduction to C++ for Game Developers](#introduction-to-c-for-game-developers)** | [Ulf], [Soraya], [Felix], [Dace] |
 | 1 | 2 | [5SD817] | **2D Game Programming with C++** | [Felix], [Dace] |
 | 1 | 3 | [5SD901] | **Linear Algebra, Trigonometry and Geometry** | [Eliel] |
-| 1 | 4 | [5SD071] | [Arcade Games][arcade-showcase] | |
+| 1 | 4 | [5SD071] | [Arcade Games][arcade-showcase] | (most of the department) |
 | 2 | 1 | [5SD820] | **[Scalable Game Worlds in C++](#scalable-game-worlds-in-c)** | [Ulf] |
 | 2 | 2 | [5SD821] | **Data Driven Graphics and Game Programming** | [Soraya], [Tommi] |
 | 2 | 3 | [5SD822] | **[Practical Game AI](#practical-game-ai)** | [Soraya], [Eliel], [Ulf] |
-| 2 | 4 | [5SD075] | [Vertical Slice][vertical-showcase] | |
+| 2 | 4 | [5SD075] | [Vertical Slice][vertical-showcase] | (most of the department) |
 | 3 | 1 | | [Elective courses](#elective-programming-courses) | |
 | 3 | 2 | | [Elective courses](#elective-programming-courses) | |
-| 3 | 3 | [5SD069] | Theory & Method + elective course | |
-| 3 | 4 | [5SD034] | [Bachelor Thesis][thesis-showcase] | |
+| 3 | 3 | [5SD069] | Theory & Method + elective course | (most of the department) |
+| 3 | 4 | [5SD034] | [Bachelor Thesis][thesis-showcase] | (most of the department) |
 
 ### Elective programming courses
 
