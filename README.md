@@ -85,7 +85,7 @@ A course about becoming a better developer in any language, taught in C++ to stu
 
 ### Introduction to Game Development for Android
 
-From 2017 to 2025 I taught game development in Kotlin on the Android platform, an elective that is no longer offered. Students learned the platform and game programming at the same time: each week they coded along with my process videos as I built the next step of a shared game, then extended that game into their own for an assessed assignment. The [course repository](https://github.com/ulfben/intro-to-android-game-development) keeps each game's step-by-step history, the articles that explained each step, and the assignment briefs.
+From 2017 to 2025 I taught game development in Kotlin on the Android platform, an online elective course that is no longer offered. Students learned the platform and game programming at the same time: each week they coded along with my process videos as I built the next step of a shared game, then extended that game into their own for an assessed assignment. The [course repository](https://github.com/ulfben/intro-to-android-game-development) keeps each game's step-by-step history, the articles that explained each step, and the assignment briefs.
 
 ![An Asteroids clone in wireframe: the ship shoots, and asteroids turn red while they collide](assets/android-asteroids-collision.gif)
 
