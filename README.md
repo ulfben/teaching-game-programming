@@ -47,5 +47,5 @@ Students build complete game agents that sense their environment, make decisions
 
 | Project | What I use it to teach |
 | --- | --- |
-| [Flocking and steering](https://github.com/ulfben/boids_workshop) | How individual steering behaviours combine into flocking, and how environment interactions and performance affect the result. The repository collects the demo and two-day workshop slides. |
+| [Flocking and steering](https://github.com/ulfben/boids_workshop) | How individual steering behaviours combine into flocking, and how environment interactions and performance affect the result. The demo builds up through six tagged stages, from basic movement to spatial partitioning. |
 | [Behaviour tree workshop](https://github.com/ulfben/behavior_trees) | Building a mental model of a running AI by tracing its behaviour tree in the debugger, frame by frame. |
